@@ -38,8 +38,8 @@
 
 | 색상 이름 | 헥스 코드 | 시각적 표현 |
 | :---: | :---: | :--- |
-| INU Blue | `#1937e0` | <span style="display:inline-block; width: 50px; height: 15px; background-color: #1937e0; border: 1px solid #ccc;"></span> (지성의 바다) |
-| INU Yellow | `#ff9900` | <span style="display:inline-block; width: 50px; height: 15px; background-color: #ff9900; border: 1px solid #ccc;"></span> (통찰의 스파크) |
+| INU Blue | `#1937e0` | 🟦 (지성의 바다) |
+| INU Yellow | `#ff9900` | 🟨(통찰의 스파크) |
 
 ## 📊 데이터 소스 및 활용
 본 작품 제작에 사용된 데이터 소스 및 범위는 다음과 같습니다.
